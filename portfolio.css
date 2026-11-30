@@ -106,3 +106,5 @@ body{background:radial-gradient(ellipse at 82% 6%,var(--glow) 0,transparent 37re
 .detail-related{padding:2.3rem 0;border-top:1px solid var(--line)}
 @media(max-width:740px){.hero,.project-hero,.detail-grid{grid-template-columns:1fr}.hero{padding:1.2rem;gap:1.25rem}.portrait{max-width:23rem}.detail-art{max-width:33rem}.project-hero{padding-block:2.2rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+.project-5{--project-tint:#cf6dce}.project-5 .project-mark{color:var(--project-tint);background:var(--accent-bg)}
