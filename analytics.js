@@ -12,7 +12,13 @@
   const choiceKey = 'valentov-analytics-consent-v1';
   const sessionDenialKey = 'valentov-analytics-denied-this-tab-v1';
   const isRussian = document.documentElement.lang.toLowerCase().startsWith('ru');
-  const copy = isRussian ? {
+  const isChinese = document.documentElement.lang.toLowerCase().startsWith('zh');
+  const copy = isChinese ? {
+    prompt: '只有在您同意后，Google Analytics 4 才会统计访问。在您选择之前，不会向 Google 发送数据。您的选择保存在此浏览器中，可以随时更改。',
+    allow: '允许', decline: '拒绝', settings: '分析设置',
+    storageErrorDenied: '浏览器未能保存选择。此标签页的访问统计已关闭；下次访问时请检查设置。',
+    storageErrorGranted: '浏览器未能保存选择。访问统计仅在此页面启用；下次访问时会再次询问。',
+  } : isRussian ? {
     prompt: 'Google Analytics 4 измеряет посещения только с вашего согласия. До выбора данные в Google не отправляются. Выбор сохраняется в этом браузере, его можно изменить.',
     allow: 'Разрешить', decline: 'Отклонить', settings: 'Настройки аналитики',
     storageErrorDenied: 'Не удалось сохранить выбор в браузере. Аналитика выключена для этой вкладки; проверьте настройки при следующем посещении.',
