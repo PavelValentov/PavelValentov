@@ -108,3 +108,5 @@ body{background:radial-gradient(ellipse at 82% 6%,var(--glow) 0,transparent 37re
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
 
 .project-5{--project-tint:#cf6dce}.project-5 .project-mark{color:var(--project-tint);background:var(--accent-bg)}
+
+.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.7rem}.service{padding:clamp(1rem,3vw,1.65rem);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:.9rem;background:var(--panel)}.service h3{font-size:clamp(1.3rem,2vw,1.9rem)}.service-cta{margin-top:1.25rem}@media(max-width:740px){.service-grid{grid-template-columns:1fr}}
